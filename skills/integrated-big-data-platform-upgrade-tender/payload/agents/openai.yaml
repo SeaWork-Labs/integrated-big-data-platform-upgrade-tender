@@ -1,0 +1,20 @@
+version: "1.0.0"
+display_name: "一体化大数据平台升级招投标商机"
+display_name_en: "Integrated Big Data Platform Upgrade Tenders"
+short_description: "一体化大数据平台升级商机查询与原文核验"
+description: "查询一体化大数据平台升级招投标线索，核验平台一体化对象与升级范围，区分纯新建、运维和设备采购。"
+default_prompt: "使用 $integrated-big-data-platform-upgrade-tender 查询一体化大数据平台升级招投标商机，说明证据和待核验事项。"
+examples_zh:
+- "查询近30天一体化大数据平台升级招投标商机，先展示第一页并说明待核验事项。"
+- "核验我提供的一体化大数据平台升级公告，整理项目范围、交付期限和资格要求。"
+- "分析一体化大数据平台升级招中标情况，说明样本覆盖、项目范围与金额口径。"
+examples_en:
+- "Find recent integrated big data platform upgrade tenders, starting with page one and noting unverified details."
+- "Review my integrated big data platform upgrade notice for project scope, delivery period and eligibility requirements."
+- "Analyze integrated big data platform upgrade tenders and awards, explaining sample coverage, project scope and amount definitions."
+interface:
+  display_name: "一体化大数据平台升级招投标商机"
+  short_description: "一体化大数据平台升级商机查询与原文核验"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $integrated-big-data-platform-upgrade-tender 查询一体化大数据平台升级招投标商机，说明证据和待核验事项。"
